@@ -1,0 +1,7 @@
+/* Custom styling tambahan untuk SSP Management System */
+#sidebar.collapsed {
+  width: 4.5rem;
+}
+#sidebar.collapsed .sidebar-label {
+  display: none;
+}
